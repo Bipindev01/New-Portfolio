@@ -7,10 +7,14 @@
 </head>
 <body>
     <header>
-        <h1 style="text-align: center;">My Portfolio</h1>
 
-        <!-- Navigation Menu -->
+        <!-- Header Section -->
         <section>
+            <h1 style="text-align: center; font-size: 35px;">My Portfolio</h1>
+        </section>
+        
+        <!-- Navigation Menu -->
+        <section style="text-align: center;">
             <nav>
                 
                     <a href="#about">About</a>|
@@ -26,10 +30,12 @@
         <!-- About Me Section -->
         <section  id="about">
             <h2>About Me</h2>
-            <div>
-                <img src="my-profile-photo.jpg" alt="Profile photo of Bipin Dev B" width="280" height="300">
+            <div style="display: flex; align-items: center;">
+                <img src="my-profile-photo.jpg" alt="Profile photo of Bipin Dev B" width="280" height="300" style="margin-right: 24px; margin: 35px; border-radius: 50%; object-fit: cover;">
+                <p>
+                    My name is Bipin Dev B, a final year B.Tech Computer Science student at Amal Jyothi College of Engineering, Koovappally, Kottayam, Kerala. I am passionate about technology, problem-solving, and exploring new areas in computer science. My interests include web development, programming, and learning emerging technologies.
+                </p>
             </div>
-            <p>My name is Bipin Dev B, a final year B.Tech Computer Science student at Amal Jyothi College of Engineering, Koovappally, Kottayam, Kerala. I am passionate about technology, problem-solving, and exploring new areas in computer science. My interests include web development, programming, and learning emerging technologies.</p>
         </section>
 
         <!-- Projects Section -->
@@ -53,16 +59,18 @@
             <h2>Contact Me</h2>
             <form>
                 <label for="name">Name:</label>
-                <br>
                 <input type="text" id="name" name="name" required placeholder="Eg: Hitler" minlength="2" maxlength="30">
                 <br><br>
+
                 <label for="email">Email:</label>
-                <br>
                 <input type="email" id="email" name="email" placeholder="Eg: hitler@example.com" minlength="5" maxlength="50" required>
                 <br><br>
 
+                <label for="phone number">Phone Number:</label>
+                <input type="tel" id="phone number" name="phone number" placeholder="Eg: 123-456-7890" required>
+                <br><br>
+
                 <label for="subject">Subject:</label>
-                <br>
                 <input type="text" id="subject" name="subject" placeholder="Eg: Internship Opportunity" maxlength="100" required>
                 <br><br>
 
@@ -78,7 +86,16 @@
     <footer>
         <br>
         <p>&copy; 2025 Bipin Dev B. All rights reserved.</p>
-        <p>Follow me on <a href="https://www.linkedin.com/in/bipindevb">LinkedIn</a> | <a href="https://github.com/Bipindev01">GitHub</a></p>
+
+        <!-- Social Media Links -->
+        <p>Follow me on 
+            <a href="https://www.linkedin.com/in/bipindevb" target="_blank" style="text-decoration:none;">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="20" style="vertical-align:middle;"/> LinkedIn
+            </a> | 
+            <a href="https://github.com/Bipindev01" target="_blank" style="text-decoration:none;">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" width="20" style="vertical-align:middle;"/> GitHub
+            </a>
+        </p>
     </footer>
     
 </body>
